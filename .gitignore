@@ -1,0 +1,42 @@
+# --- Unreal Engine ---
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Script/
+.pvs-studio
+.vscode
+.vs
+.idea
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# --- Visual Studio 2026 / C++ ---
+# Ignorar carpetas de compilación y bases de datos de Intellisense
+.vs/
+*.vcxproj.user
+*.sql
+*.sqlite
+/VC.db-shm
+/VC.db-wal
+
+# --- Archivos de Sistema y Otros ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Plugins ---
+# Si usas plugins que se compilan, ignora sus carpetas temporales
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# --- Otros ---
+# No ignorar archivos de configuración importantes
+!Config/*.ini
